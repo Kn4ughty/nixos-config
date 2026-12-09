@@ -387,6 +387,8 @@ in
     icu
     webkitgtk_4_1
     stdenv.cc.cc.lib
+    alsa-lib
+    pulseaudio
   ];
 
   systemd.user.targets.sway-session = {
